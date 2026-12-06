@@ -11,12 +11,23 @@
 ![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
 </div>
-![image alt](https://github.com/arunparmar01/SUPERMARKET-SALES-DASHBOARD/blob/main/supermarket-dashboard.png?raw=true)
+
 ## 📌 Project Overview
 
 The **Supermarket Sales Dashboard** is an Excel-based data analysis project created to explore and understand supermarket sales performance. It presents key business metrics and visual summaries from transaction data, helping users analyze revenue, customer behavior, product-line performance, branch locations, and customer ratings.
 
 The workbook uses **PivotTables, charts, and KPI summaries** to turn raw sales records into an easy-to-understand dashboard.
+
+
+## 📊 Dashboard Preview
+
+Here is a preview of my **Super Market Sales Dashboard**, created using Microsoft Excel.
+
+<p align="center">
+  <img src="images/supermarket-dashboard.png" 
+       alt="Super Market Sales Dashboard"
+       width="100%">
+</p>
 
 ## 🎯 Project Objectives
 
