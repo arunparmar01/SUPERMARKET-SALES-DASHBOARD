@@ -12,10 +12,6 @@
 
 </div>
 
-## 📊 Dashboard Preview
-
-Here is a preview of my **Super Market Sales Dashboard**, created using Microsoft Excel.
-
 <p align="center">
   <img src="images/supermarket-dashboard.png" 
        alt="Super Market Sales Dashboard"
