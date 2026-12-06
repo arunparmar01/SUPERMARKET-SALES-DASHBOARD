@@ -18,15 +18,12 @@ The **Supermarket Sales Dashboard** is an Excel-based data analysis project crea
 
 The workbook uses **PivotTables, charts, and KPI summaries** to turn raw sales records into an easy-to-understand dashboard.
 
-
 ## 📊 Dashboard Preview
 
 Here is a preview of my **Super Market Sales Dashboard**, created using Microsoft Excel.
 
 <p align="center">
-  <img src="images/supermarket-dashboard.png" 
-       alt="Super Market Sales Dashboard"
-       width="100%">
+  <img src="./supermarket-dashboard.png" alt="Excel Dashboard" width="100%">
 </p>
 
 ## 🎯 Project Objectives
