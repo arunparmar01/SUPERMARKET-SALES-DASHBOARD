@@ -133,6 +133,12 @@ The `Data` worksheet contains 1,000 supermarket transaction records. The source 
 
 **Arun Parmar**
 
+Contact info :
+
+parmararun5503@gmail.com
+
++91-8221031304
+
 📊 Excel Dashboard Project  
 💡 Interested in Data Analytics, Excel, and Data Visualization
 
